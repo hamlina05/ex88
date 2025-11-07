@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Weather Report</title>
+</head>
+<body>
+  <h2>World Weather Report Form</h2>
+
+  <form action="/add" method="POST">
+    <label>City:</label>
+    <input type="text" name="city" required><br><br>
+
+    <label>Country:</label>
+    <input type="text" name="country" required><br><br>
+
+    <label>Temperature (°C):</label>
+    <input type="number" name="temperature" step="0.1" required><br><br>
+
+    <label>Humidity (%):</label>
+    <input type="number" name="humidity" step="0.1" required><br><br>
+
+    <label>Condition:</label>
+    <input type="text" name="condition" placeholder="e.g., Rainy, Sunny" required><br><br>
+
+    <label>Description:</label>
+    <input type="text" name="description" placeholder="e.g., Light showers" required><br><br>
+
+    <label>Latitude:</label>
+    <input type="number" name="lat" step="0.0001" required><br><br>
+
+    <label>Longitude:</label>
+    <input type="number" name="lon" step="0.0001" required><br><br>
+
+    <button type="submit">Submit Weather Report</button>
+  </form>
+</body>
+</html>
